@@ -64,7 +64,7 @@ Before running this application, you'll need:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/letsbegincode/GalleryFlow.git
 cd gallery-app-main
 ```
 
